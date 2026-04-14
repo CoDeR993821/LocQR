@@ -2,6 +2,8 @@
 
 A Rust app that takes coordinates in any common format and generates a QR code linking to the location on Google Maps. Ships with both a GUI and a CLI.
 
+![LocQR Screenshot](screenshots/screenshot.png)
+
 ## Download
 
 Grab the latest Windows executable from the [Releases page](https://github.com/CoDeR-Code2026/LocQR/releases/latest) — no installation or Rust toolchain required.
